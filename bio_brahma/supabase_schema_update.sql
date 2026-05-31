@@ -1,0 +1,2 @@
+-- This file previously contained email and SMTP OTP table definitions.
+-- They have been removed as the project has fully migrated to Phone Auth.

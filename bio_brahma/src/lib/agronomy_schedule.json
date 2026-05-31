@@ -1,0 +1,488 @@
+[
+  {
+    "dap": 0,
+    "operation": "FYM + O-Max (RRT)+ Comb- Dose + DAP +MoP",
+    "dose": "2 to 4 Ton+80 Kg+25 Kg+ 50 Kg + 25 Kg",
+    "method": "Soil application",
+    "operation_mr": "शेणखत + ओ-मॅक्स (RRT) + कॉम्बी-डोस + डीएपी + एमओपी",
+    "dose_mr": "२ ते ४ टन + ८० किलो + २५ किलो + ५० किलो + २५ किलो",
+    "method_mr": "मातीत मिसळा"
+  },
+  {
+    "dap": 7,
+    "operation": "12:61:00 + Humate",
+    "dose": "2kg+1L",
+    "method": "Drenching",
+    "operation_mr": "१२:६१:०० + ह्युमेट",
+    "dose_mr": "२ किलो + १ लिटर",
+    "method_mr": "आळवणी (ड्रेन्चिंग)"
+  },
+  {
+    "dap": 14,
+    "operation": "12:61:00+ BramhaZyme",
+    "dose": "2kgs+1L",
+    "method": "Drenching",
+    "operation_mr": "१२:६१:०० + ब्रह्माझाइम",
+    "dose_mr": "२ किलो + १ लिटर",
+    "method_mr": "आळवणी (ड्रेन्चिंग)"
+  },
+  {
+    "dap": 21,
+    "operation": "12:61:00 + Power-10",
+    "dose": "2kgs+1L",
+    "method": "Drenching/ Spray",
+    "operation_mr": "१२:६१:०० + पॉवर-१०",
+    "dose_mr": "२ किलो + १ लिटर",
+    "method_mr": "आळवणी / फवारणी"
+  },
+  {
+    "dap": 28,
+    "operation": "Bramha-NPK+ Pottasium Scheonite+ Amino acid",
+    "dose": "3 L+2kgs+2L",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-एनपीके + पोटॅशियम शोनाइट + अमिनो ऍसिड",
+    "dose_mr": "३ लिटर + २ किलो + २ लिटर",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 35,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 43,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 45,
+    "operation": "12:61:00 ws",
+    "dose": "2 kg",
+    "method": "Fertigation",
+    "operation_mr": "१२:६१:०० WS",
+    "dose_mr": "२ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 47,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 51,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 55,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 57,
+    "operation": "12:61:00 ws",
+    "dose": "2 kg",
+    "method": "Fertigation",
+    "operation_mr": "१२:६१:०० WS",
+    "dose_mr": "२ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 59,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 63,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 69,
+    "operation": "Urea through drip",
+    "dose": "4 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "४ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 76,
+    "operation": "Bramha-NPK+ Pottasium Scheonite+ Amino acid",
+    "dose": "3L+2 Kg+2L",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-एनपीके + पोटॅशियम शोनाइट + अमिनो ऍसिड",
+    "dose_mr": "३ लिटर + २ किलो + २ लिटर",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 83,
+    "operation": "19 all+ Power-10",
+    "dose": "1 kg+1L",
+    "method": "Spray",
+    "operation_mr": "१९:१९:१९ + पॉवर-१०",
+    "dose_mr": "१ किलो + १ लिटर",
+    "method_mr": "फवारणी"
+  },
+  {
+    "dap": 90,
+    "operation": "Urea+DAP+MOP+O-Max (RRT)+Combi Dose+ Neo-20",
+    "dose": "50+50+50+80+25+80",
+    "method": "Soil application",
+    "operation_mr": "युरिया + डीएपी + एमओपी + ओ-मॅक्स (RRT) + कॉम्बी डोस + निओ-२०",
+    "dose_mr": "५०+५०+५०+८०+२५+८०",
+    "method_mr": "मातीत मिसळा"
+  },
+  {
+    "dap": 92,
+    "operation": "Earthing up",
+    "dose": "",
+    "method": "",
+    "operation_mr": "भरणी करणे (Earthing up)",
+    "dose_mr": "",
+    "method_mr": ""
+  },
+  {
+    "dap": 97,
+    "operation": "Urea through drip",
+    "dose": "6 kgs",
+    "method": "fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "६ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 101,
+    "operation": "Urea through drip",
+    "dose": "6 kgs",
+    "method": "fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "६ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 103,
+    "operation": "13:00:45",
+    "dose": "2 kg",
+    "method": "Fertigation",
+    "operation_mr": "१३:००:४५",
+    "dose_mr": "२ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 105,
+    "operation": "Urea through drip",
+    "dose": "6 kgs",
+    "method": "fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "६ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 111,
+    "operation": "12.61.00",
+    "dose": "2 kgs",
+    "method": "fertigation",
+    "operation_mr": "१२:६१:००",
+    "dose_mr": "२ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 114,
+    "operation": "Urea through drip",
+    "dose": "6 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ठिबकद्वारे युरिया",
+    "dose_mr": "६ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 120,
+    "operation": "GA+Power-10+BramhaZyme+19:19:19",
+    "dose": "10 gms+1L+500ml+2Kgs+250 gms",
+    "method": "Foliar spray",
+    "operation_mr": "जीए + पॉवर-१० + ब्रह्माझाइम + १९:१९:१९",
+    "dose_mr": "१० ग्रॅम + १ लिटर + ५०० मिली + २ किलो + २५० ग्रॅम",
+    "method_mr": "पानांवर फवारणी"
+  },
+  {
+    "dap": 125,
+    "operation": "O-Max (RRT)+10:26:26+Neem cake",
+    "dose": "80kg+50kg+50Kg",
+    "method": "Soil application",
+    "operation_mr": "ओ-मॅक्स (RRT) + १०:२६:२६ + निम पेंड",
+    "dose_mr": "८० किलो + ५० किलो + ५० किलो",
+    "method_mr": "मातीत मिसळा"
+  },
+  {
+    "dap": 130,
+    "operation": "19 all",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "१९:१९:१९",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 135,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 142,
+    "operation": "Ammonium sulphate+MoP",
+    "dose": "50 kg+25 kg",
+    "method": "Soil application",
+    "operation_mr": "अमोनियम सल्फेट + एमओपी",
+    "dose_mr": "५० किलो + २५ किलो",
+    "method_mr": "मातीत मिसळा"
+  },
+  {
+    "dap": 149,
+    "operation": "BramhaZyme+Power-10",
+    "dose": "100 tablets+1 L",
+    "method": "Drone spray",
+    "operation_mr": "ब्रह्माझाइम + पॉवर-१०",
+    "dose_mr": "१०० गोळ्या + १ लिटर",
+    "method_mr": "ड्रोनद्वारे फवारणी"
+  },
+  {
+    "dap": 151,
+    "operation": "19 all",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "१९:१९:१९",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 153,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 155,
+    "operation": "Urea+MoP",
+    "dose": "10 kgs+2 kg",
+    "method": "Fertigation",
+    "operation_mr": "युरिया + एमओपी",
+    "dose_mr": "१० किलो + २ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 157,
+    "operation": "19 all",
+    "dose": "5 kgs",
+    "method": "Fertigation",
+    "operation_mr": "१९:१९:१९",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 159,
+    "operation": "Urea + MoP",
+    "dose": "10 kg + 2 kg",
+    "method": "Fertigation",
+    "operation_mr": "युरिया + एमओपी",
+    "dose_mr": "१० किलो + २ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 161,
+    "operation": "19 all",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "१९:१९:१९",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 163,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 165,
+    "operation": "Urea",
+    "dose": "10 kgs",
+    "method": "Fertigation",
+    "operation_mr": "युरिया",
+    "dose_mr": "१० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 167,
+    "operation": "MoP",
+    "dose": "10 kg",
+    "method": "Fertigation",
+    "operation_mr": "एमओपी",
+    "dose_mr": "१० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 169,
+    "operation": "19 all",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "१९:१९:१९",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 171,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 173,
+    "operation": "Urea+MoP",
+    "dose": "10 kg +2 kg",
+    "method": "Fertigation",
+    "operation_mr": "युरिया + एमओपी",
+    "dose_mr": "१० किलो + २ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 175,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 177,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kg",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 179,
+    "operation": "Urea+MoP",
+    "dose": "10 kgs + 2kgs",
+    "method": "Fertigation",
+    "operation_mr": "युरिया + एमओपी",
+    "dose_mr": "१० किलो + २ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 181,
+    "operation": "Bramha-10 WSF",
+    "dose": "5 kgs",
+    "method": "Fertigation",
+    "operation_mr": "ब्रह्मा-१० WSF",
+    "dose_mr": "५ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 183,
+    "operation": "Urea + MoP",
+    "dose": "10 kgs + 2kgs",
+    "method": "Fertigation",
+    "operation_mr": "युरिया + एमओपी",
+    "dose_mr": "१० किलो + २ किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 210,
+    "operation": "Ammonium sulphate",
+    "dose": "10 kg",
+    "method": "Fertigation",
+    "operation_mr": "अमोनियम सल्फेट",
+    "dose_mr": "१० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 220,
+    "operation": "MoP",
+    "dose": "10 Kg",
+    "method": "Fertigation",
+    "operation_mr": "एमओपी",
+    "dose_mr": "१० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 230,
+    "operation": "Ammonium sulphate",
+    "dose": "20 kg",
+    "method": "Fertigation",
+    "operation_mr": "अमोनियम सल्फेट",
+    "dose_mr": "२० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 240,
+    "operation": "MoP",
+    "dose": "20 Kg",
+    "method": "Fertigation",
+    "operation_mr": "एमओपी",
+    "dose_mr": "२० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 250,
+    "operation": "Ammonium sulphate",
+    "dose": "20 kg",
+    "method": "Fertigation",
+    "operation_mr": "अमोनियम सल्फेट",
+    "dose_mr": "२० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  },
+  {
+    "dap": 280,
+    "operation": "MoP",
+    "dose": "20 Kg",
+    "method": "Fertigation",
+    "operation_mr": "एमओपी",
+    "dose_mr": "२० किलो",
+    "method_mr": "ठिबकद्वारे (फर्टिगेशन)"
+  }
+]
