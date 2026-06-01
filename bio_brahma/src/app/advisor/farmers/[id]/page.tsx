@@ -22,12 +22,38 @@ import {
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
+interface FarmerPlot {
+  location_name?: string;
+  size_acres?: number;
+  crop_variety?: string;
+  plantation_date?: string;
+  latitude?: number;
+  longitude?: number;
+}
+
+interface FarmerDetail {
+  id: string;
+  full_name: string;
+  phone_number: string;
+  status: string;
+  health: number;
+  daysToHarvest: string | number;
+  pendingQueries: number;
+  plot?: FarmerPlot;
+}
+
+interface Note {
+  id: string;
+  note_text: string;
+  created_at: string;
+}
+
 export default function FarmerDetailPage() {
   const params = useParams();
   const farmerId = params.id as string;
 
-  const [farmer, setFarmer] = useState<any>(null);
-  const [notes, setNotes] = useState<any[]>([]);
+  const [farmer, setFarmer] = useState<FarmerDetail | null>(null);
+  const [notes, setNotes] = useState<Note[]>([]);
   const [loading, setLoading] = useState(true);
   const [noteText, setNoteText] = useState("");
   const [addingNote, setAddingNote] = useState(false);
@@ -40,7 +66,7 @@ export default function FarmerDetailPage() {
         const farmersRes = await fetch("/api/advisor/farmers");
         const farmersData = await farmersRes.json();
         if (Array.isArray(farmersData)) {
-          const found = farmersData.find((f: any) => f.id === farmerId);
+          const found = farmersData.find((f: FarmerDetail) => f.id === farmerId);
           setFarmer(found || null);
         }
 

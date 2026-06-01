@@ -36,7 +36,7 @@ export default async function DashboardPage() {
             Welcome, {profile?.full_name || "Farmer"}
           </h1>
           <p className="text-sm text-slate-500">
-            Here's an overview of your sugarcane plots today.
+            Here&apos;s an overview of your sugarcane plots today.
           </p>
         </div>
       </div>

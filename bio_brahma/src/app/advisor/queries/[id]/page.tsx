@@ -17,12 +17,19 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { ChatWindow } from "@/components/chat/ChatWindow";
 
+interface QueryThread {
+  id: string;
+  farmerName: string;
+  status: "pending" | "resolved";
+  messages: Record<string, unknown>[];
+}
+
 export default function AdvisorQueryThreadPage() {
   const params = useParams();
   const router = useRouter();
   const queryId = params.id as string;
 
-  const [query, setQuery] = useState<any>(null);
+  const [query, setQuery] = useState<QueryThread | null>(null);
   const [loading, setLoading] = useState(true);
   const [isResolving, setIsResolving] = useState(false);
   const [myId, setMyId] = useState<string | null>(null);
@@ -32,7 +39,7 @@ export default function AdvisorQueryThreadPage() {
       const res = await fetch("/api/advisor/queries");
       const data = await res.json();
       if (data.userId) setMyId(data.userId);
-      const found = data.queries?.find((q: any) => q.id === queryId);
+      const found = data.queries?.find((q: QueryThread) => q.id === queryId);
       setQuery(found || null);
     } catch (err) {
       console.error("Error fetching thread:", err);

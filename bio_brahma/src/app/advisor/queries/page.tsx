@@ -17,8 +17,24 @@ import {
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
+interface QueryItem {
+  id: string;
+  farmerName: string;
+  lastMessage: string;
+  lastMessageTime: string;
+  messageCount: number;
+  hasMedia: boolean;
+  status: "pending" | "resolved";
+}
+
+interface QueryData {
+  queries: QueryItem[];
+  stats: { open: number; resolved: number; total: number };
+  userId?: string;
+}
+
 export default function AdvisorQueriesPage() {
-  const [data, setData] = useState<any>({ queries: [], stats: { open: 0, resolved: 0, total: 0 } });
+  const [data, setData] = useState<QueryData>({ queries: [], stats: { open: 0, resolved: 0, total: 0 } });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [filter, setFilter] = useState<"all" | "pending" | "resolved">("all");
@@ -35,9 +51,9 @@ export default function AdvisorQueriesPage() {
       } else {
         setData(json);
       }
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error("Error fetching queries:", err);
-      setError(err.message || "Failed to load queries");
+      setError(err instanceof Error ? err.message : "Failed to load queries");
     } finally {
       setLoading(false);
     }
@@ -48,12 +64,12 @@ export default function AdvisorQueriesPage() {
   }, []);
 
   const filteredQueries = (data?.queries || [])
-    .filter((q: any) => {
+    .filter((q: QueryItem) => {
       if (filter === "pending") return q.status === "pending";
       if (filter === "resolved") return q.status === "resolved";
       return true;
     })
-    .filter((q: any) =>
+    .filter((q: QueryItem) =>
       q.farmerName?.toLowerCase().includes(searchQuery.toLowerCase()) ||
       q.lastMessage?.toLowerCase().includes(searchQuery.toLowerCase())
     );
@@ -146,7 +162,7 @@ export default function AdvisorQueriesPage() {
           </div>
         ) : (
           <div className="space-y-3">
-            {filteredQueries.map((query: any) => (
+            {filteredQueries.map((query: QueryItem) => (
               <Link key={query.id} href={`/advisor/queries/${query.id}`}>
                 <Card className={cn(
                   "p-4 md:p-5 border-none shadow-md hover:shadow-xl transition-all group cursor-pointer mb-3",

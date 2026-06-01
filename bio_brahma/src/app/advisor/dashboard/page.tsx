@@ -21,9 +21,23 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 
+interface AdvisorStats {
+  userName?: string;
+  totalFarmers: number;
+  pendingQueries: number;
+  overdueQueries: number;
+  visitsThisMonth: number;
+  avgHealth: number;
+  alerts: string[];
+  nextReminder?: {
+    title: string;
+    due_date: string;
+  };
+}
+
 export default function AdvisorDashboardPage() {
   const router = useRouter();
-  const [stats, setStats] = useState<any>(null);
+  const [stats, setStats] = useState<AdvisorStats | null>(null);
   const [loading, setLoading] = useState(true);
 
   const fetchStats = async () => {

@@ -18,8 +18,27 @@ import {
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
+interface Farmer {
+  id: string;
+  full_name: string;
+  phone_number: string;
+  status: string;
+  health: number;
+  daysToHarvest: string | number;
+  pendingQueries: number;
+  pendingReminders: number;
+  plot?: {
+    location_name?: string;
+    size_acres?: number;
+    crop_variety?: string;
+    plantation_date?: string;
+    latitude?: number;
+    longitude?: number;
+  };
+}
+
 export default function AdvisorFarmersPage() {
-  const [farmers, setFarmers] = useState<any[]>([]);
+  const [farmers, setFarmers] = useState<Farmer[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState("");
   const [statusFilter, setStatusFilter] = useState("all");
