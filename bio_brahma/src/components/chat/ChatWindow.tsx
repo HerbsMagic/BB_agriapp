@@ -99,7 +99,7 @@ export function ChatWindow({
     setLoading(true);
     try {
       const formData = new FormData();
-      formData.append("message", messageText);
+      formData.append("message_text", messageText);
       if (audioBlob) formData.append("audio", audioBlob, "voice_note.mp3");
       if (imageFile) formData.append("image", imageFile);
       if (videoFile) formData.append("video", videoFile);
