@@ -44,7 +44,7 @@ export async function GET() {
     const farmerIds = farmers?.map(f => f.id) || [];
 
     // 2. Get pending query counts per farmer
-    let queryCountMap: Record<string, number> = {};
+    const queryCountMap: Record<string, number> = {};
     if (farmerIds.length > 0) {
       const { data: queries } = await supabaseAdmin
         .from("queries")
@@ -60,7 +60,7 @@ export async function GET() {
     }
 
     // 3. Get pending reminders count per farmer
-    let reminderCountMap: Record<string, number> = {};
+    const reminderCountMap: Record<string, number> = {};
     if (farmerIds.length > 0) {
       const { data: reminders } = await supabaseAdmin
         .from("reminders")
@@ -78,7 +78,7 @@ export async function GET() {
 
     // 4. Enrich farmer data
     const enrichedFarmers = (farmers || []).map(farmer => {
-      const plot = (farmer as any).plots?.[0];
+      const plot = (farmer as { plots?: Record<string, unknown>[] }).plots?.[0];
 
       // Crop health = data completeness
       const fields = [plot?.location_name, plot?.size_acres, plot?.crop_variety, plot?.plantation_date];
@@ -111,8 +111,8 @@ export async function GET() {
     });
 
     return NextResponse.json(enrichedFarmers);
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("Error fetching advisor farmers:", error);
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ error: error instanceof Error ? error.message : "Unknown error" }, { status: 500 });
   }
 }

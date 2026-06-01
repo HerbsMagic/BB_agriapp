@@ -19,9 +19,28 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+interface Visit {
+  id: string;
+  farmerName: string;
+  visit_date: string;
+  notes?: string;
+  photo_url?: string;
+  gps_lat?: number;
+  gps_lon?: number;
+}
+
+interface VisitFarmer {
+  id: string;
+  full_name: string;
+  plot?: {
+    id: string;
+    location_name?: string;
+  };
+}
+
 export default function AdvisorVisitsPage() {
-  const [visits, setVisits] = useState<any[]>([]);
-  const [farmers, setFarmers] = useState<any[]>([]);
+  const [visits, setVisits] = useState<Visit[]>([]);
+  const [farmers, setFarmers] = useState<VisitFarmer[]>([]);
   const [loading, setLoading] = useState(true);
   const [showForm, setShowForm] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
@@ -289,7 +308,7 @@ export default function AdvisorVisitsPage() {
           <div className="flex flex-col items-center justify-center py-20 gap-4">
             <MapPin className="w-16 h-16 text-slate-200" />
             <p className="text-slate-400 font-bold text-lg uppercase tracking-widest">No visits logged yet</p>
-            <p className="text-sm text-slate-400">Tap "Log Visit" to record your first field visit.</p>
+            <p className="text-sm text-slate-400">Tap &quot;Log Visit&quot; to record your first field visit.</p>
           </div>
         ) : (
           <div className="space-y-6">
