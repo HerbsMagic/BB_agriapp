@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-4">
             <h3 className="text-xl font-bold text-slate-900 border-l-4 border-green-500 pl-3">1. Introduction</h3>
             <p className="text-slate-600 leading-relaxed">
-              Welcome to <strong>[Company Name]</strong> ("we," "our," or "us"). We are committed to protecting your privacy and ensuring the security of your personal data. This Privacy Policy outlines our practices regarding the collection, use, processing, and protection of your information when you use the BioBrahma Agritech SaaS application ("App") and our website (<strong>[Website URL]</strong>).
+              Welcome to <strong>Bio Brahma</strong> ("we," "our," or "us"). We are committed to protecting your privacy and ensuring the security of your personal data. This Privacy Policy outlines our practices regarding the collection, use, processing, and protection of your information when you use the BioBrahma Agritech SaaS application ("App") and our website (<strong>biobrahma.vercel.app</strong>).
             </p>
             <p className="text-slate-600 leading-relaxed">
               This policy has been designed to strictly comply with the <strong>Digital Personal Data Protection Act, 2023 (DPDPA)</strong> of India and aligns with global privacy best practices, including <strong>ISO/IEC 27701 Privacy Information Management System (PIMS)</strong> principles.
@@ -55,7 +55,7 @@ export default function PrivacyPolicyPage() {
             <h3 className="text-xl font-bold text-slate-900 border-l-4 border-green-500 pl-3">3. Definitions</h3>
             <ul className="list-disc list-inside space-y-2 text-slate-600 ml-4">
               <li><strong className="text-slate-800">Data Principal:</strong> The individual to whom the personal data relates (e.g., You).</li>
-              <li><strong className="text-slate-800">Data Fiduciary:</strong> The entity determining the purpose and means of processing personal data (e.g., [Company Name]).</li>
+              <li><strong className="text-slate-800">Data Fiduciary:</strong> The entity determining the purpose and means of processing personal data (e.g., Bio Brahma).</li>
               <li><strong className="text-slate-800">Data Processor:</strong> Any entity processing personal data on behalf of the Data Fiduciary.</li>
               <li><strong className="text-slate-800">Personal Data:</strong> Any data about an individual who is identifiable by or in relation to such data.</li>
             </ul>
@@ -126,18 +126,7 @@ export default function PrivacyPolicyPage() {
             </ul>
           </section>
 
-          <section className="space-y-4 pt-6 border-t border-slate-100">
-            <h3 className="text-xl font-bold text-slate-900">11. Contact & Grievance Officer</h3>
-            <p className="text-slate-600 leading-relaxed">
-              In accordance with the DPDP Act 2023, we have appointed a Grievance Officer to address your privacy concerns. We commit to acknowledging your grievance within 24 hours.
-            </p>
-            <div className="bg-slate-50 p-4 rounded-md border border-slate-200 mt-4 text-sm text-slate-700 space-y-2">
-              <p><strong>Name / Designation:</strong> [Insert Name / Title]</p>
-              <p><strong>Company:</strong> [Company Name]</p>
-              <p><strong>Email:</strong> [Insert Grievance Officer Email]</p>
-              <p><strong>Address:</strong> [Insert Company Address]</p>
-            </div>
-          </section>
+
 
         </div>
       </main>
