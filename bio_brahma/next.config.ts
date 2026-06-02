@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import withPWAInit from "@ducanh2912/next-pwa";
+import nextra from "nextra";
 
 const withPWA = withPWAInit({
   dest: "public",
@@ -30,4 +31,6 @@ const withPWA = withPWAInit({
 
 const nextConfig: NextConfig = {};
 
-export default withPWA(nextConfig);
+const withNextra = nextra({});
+
+export default withNextra(withPWA(nextConfig));
