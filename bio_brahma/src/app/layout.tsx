@@ -29,6 +29,7 @@ export const viewport = {
 
 import { PWAInstallPrompt } from "@/components/PWAInstallPrompt";
 import { AnalyticsProvider } from "@/components/AnalyticsProvider";
+import { MetaPixelProvider } from "@/components/MetaPixelProvider";
 
 export default function RootLayout({
   children,
@@ -45,6 +46,7 @@ export default function RootLayout({
         {children}
         <PWAInstallPrompt />
         <AnalyticsProvider />
+        <MetaPixelProvider />
         <script
           dangerouslySetInnerHTML={{
             __html: `
